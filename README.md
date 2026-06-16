@@ -28,7 +28,7 @@ I specialize in building web-based information systems using **Laravel**, **Word
 - 🛠️ &nbsp;Focused on full-stack dev, system information, & database management
 - 📣 &nbsp;Also experienced in **Google Ads** & digital marketing support
 - 🌱 &nbsp;Currently deepening knowledge in DevOps, cybersecurity & SPBE compliance
-- ⚡ &nbsp;Fun fact: I manage servers *and* write code - true full stack 😄
+- ⚡ &nbsp;I manage servers *and* write code
 
 ---
 
