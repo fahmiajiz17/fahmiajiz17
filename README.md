@@ -22,7 +22,7 @@
 
 Hi! I'm **Fahmi Ajiz** - an Informatics Engineering graduate and Full Stack Developer
 
-I specialize in building web-based information systems using **Laravel**, **WordPress**, and modern web technologies. My experience spans both product development and database management, backed by hands-on work through a **government internship program** and various **freelance projects**.
+I specialize in building web-based information systems using **Laravel**, **React**, **Next.js**, **WordPress**, and modern web technologies. Experienced in information system development, database management, and Google Ads. Accustomed to working in professional environments, collaborating within teams, and developing efficient digital solutions tailored to business needs.
 
 - 🎓 &nbsp;Informatics Engineering graduate
 - 🛠️ &nbsp;Focused on full-stack dev, system information, & database management
